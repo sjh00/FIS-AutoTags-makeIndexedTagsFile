@@ -1,0 +1,34 @@
+# Machine-specific paths
+config.ini
+
+# Generated string database (official Fallout 4 text — do not publish)
+Fallout4Strings.sql
+Fallout4Strings.sqlite
+*.sqlite
+*.db
+
+# xTranslator dumps of official Fallout 4 strings (Bethesda copyright)
+tools/xStrings/*
+!tools/xStrings/README.md
+
+# Compressed copies of the string database
+*.7z
+tools/*.7z
+
+# Scratch input/output for the AutoTags translator helper
+tools/en2cn.txt
+tools/*.translated.ini
+tools/*.translated.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
